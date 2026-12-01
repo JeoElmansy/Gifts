@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmad Almansy's Birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8ede7;--ink:#4d3d38;--soft:#8a7770;--card:rgba(255,251,247,.74);--line:rgba(184,137,43,.35);--g1:#8a6317;--g2:#e8c85f;--g3:#a77a1f;--shadow:rgba(120,80,60,.15)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b2220;--ink:#f4e8e1;--soft:#c2aca3;--card:rgba(66,50,47,.72);--shadow:rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#2b2220;--ink:#f4e8e1;--soft:#c2aca3;--card:rgba(66,50,47,.72);--shadow:rgba(0,0,0,.35)}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);font-family:"Tajawal",Tahoma,sans-serif;color:var(--ink);background:
+radial-gradient(circle at 15% 8%,rgba(240,170,185,.55),transparent 38%),
+radial-gradient(circle at 90% 30%,rgba(250,215,120,.45),transparent 40%),
+radial-gradient(circle at 10% 70%,rgba(160,200,150,.4),transparent 40%),
+radial-gradient(circle at 85% 95%,rgba(240,170,185,.5),transparent 40%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+main{max-width:480px;margin:0 auto;padding:22px 16px 110px}
+.gold{font-family:"Aref Ruqaa","Amiri",serif;background:linear-gradient(135deg,var(--g1),var(--g2) 50%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.card{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:28px;padding:26px 20px;margin:18px 0;box-shadow:0 10px 30px var(--shadow);text-align:center;opacity:0;transform:translateY(26px);transition:.9s}
+.card.in{opacity:1;transform:none}
+h1{font-size:64px;margin:6px 0 14px;line-height:1.2}
+h2{font-size:26px;margin:0 0 10px}
+h3{font-size:20px;margin:18px 0 8px}
+p{line-height:2;margin:8px 0;font-size:17px}
+.sign{font-size:20px;margin-top:14px}
+.count-pill{display:inline-block;background:rgba(184,137,43,.14);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13.5px;color:var(--soft);margin-bottom:8px}
+.sub-block{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:var(--bg);transition:opacity 1s,visibility 1s;cursor:pointer}
+#intro.off{opacity:0;visibility:hidden}
+.oval{width:min(78vw,340px);height:min(124vw,540px);max-height:82vh;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 7px rgba(255,255,255,.35),inset 0 0 0 9px var(--line),0 18px 50px var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center}
+.emb{font-family:"Aref Ruqaa",serif;font-size:150px;line-height:1;color:var(--bg);text-shadow:-3px -3px 5px rgba(255,255,255,.7),4px 5px 9px rgba(120,80,60,.3)}
+.tap{color:var(--soft);font-size:15px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* calendar */
+.cal{width:150px;margin:6px auto 4px;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 8px 22px var(--shadow)}
+.cal b{display:block;background:#33302f;color:#fff;padding:5px;font-size:15px}
+.cal i{display:block;font-style:normal;font-size:64px;font-weight:700;line-height:1.3}
+.cal small{display:block;color:var(--soft);padding-bottom:10px}
+/* countdown */
+.cd{display:flex;justify-content:space-around;margin-top:10px}
+.cd div{flex:1;border-inline-start:1px solid var(--line)}
+.cd div:first-child{border:0}
+.cd strong{display:block;font-size:34px}
+.cd span{font-size:13px;color:var(--soft)}
+/* timeline */
+.tl{position:relative;text-align:right;padding-right:30px;margin-top:8px}
+.tl::before{content:"";position:absolute;right:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl div{position:relative;background:var(--card);border-radius:16px;padding:12px 14px;margin:12px 0;box-shadow:0 4px 14px var(--shadow)}
+.tl div::before{content:"";position:absolute;right:-27px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--bg)}
+.tl b{display:block;font-size:17px}.tl span{font-size:14.5px;color:var(--soft);line-height:1.8}
+/* photo upload & gallery */
+.photo-box{border-radius:20px;border:2px dashed var(--line);padding:14px;background:rgba(255,255,255,.18);margin-top:10px}
+.photo-pick{min-height:150px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:var(--soft);cursor:pointer;overflow:hidden;background:var(--card)}
+.photo-pick img{width:100%;max-height:240px;object-fit:cover;display:block}
+.gallery-item{background:var(--card);border-radius:18px;padding:10px;margin:12px 0;box-shadow:0 4px 14px var(--shadow);text-align:right}
+.gallery-item img{width:100%;max-height:280px;object-fit:cover;border-radius:14px;display:block;margin-bottom:8px}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13.5px;color:var(--soft)}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;border:1px solid var(--line)}
+.badge.priv{background:rgba(138,99,23,.14);color:var(--ink)}
+/* wishes & messages */
+.wish{background:var(--card);border-radius:16px;padding:12px;margin:10px 0;box-shadow:0 4px 14px var(--shadow);font-size:16px}
+.btn{font:inherit;border:0;border-radius:999px;padding:11px 24px;margin-top:8px;background:linear-gradient(135deg,var(--g1),var(--g2),var(--g3));color:#fff;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+#mName,#mText,#pName,#pwd,.vis-sel{width:100%;font:inherit;border:1px solid var(--line);border-radius:14px;padding:10px;margin:6px 0;background:var(--card);color:var(--ink)}
+.msg{text-align:right}
+.msg b{display:inline-block;font-size:14px;color:var(--soft);margin-left:6px}
+.msg span.body-txt{display:block;margin-top:4px;line-height:1.7}
+.del-btn{float:left;border:0;background:none;color:#b3402f;font-size:18px;cursor:pointer;padding:0 4px}
+/* nav */
+nav{position:fixed;bottom:0;left:0;right:0;z-index:20;display:flex;justify-content:center;padding:0 12px calc(12px + env(safe-area-inset-bottom,0px))}
+nav div{display:flex;align-items:center;gap:26px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;padding:8px 26px;box-shadow:0 8px 24px var(--shadow)}
+nav button{border:0;background:none;font-size:22px;cursor:pointer;color:var(--ink);padding:6px}
+nav .mid{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--g2),var(--g3));color:#fff;margin-top:-22px;box-shadow:0 6px 16px var(--shadow)}
+.petal,.heart{position:fixed;pointer-events:none;z-index:10}
+.petal{top:-20px;width:10px;height:14px;border-radius:70% 0 70% 0;background:rgba(214,140,150,.55);animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+.heart{bottom:70px;font-size:24px;animation:up 1.6s forwards}
+@keyframes up{to{transform:translate(var(--dx),-60vh);opacity:0}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<div id="intro"><div class="oval"><div class="emb gold" style="font-size:70px;padding:0 8px;color:transparent;text-shadow:none">للقائد</div><div class="gold" style="font-size:30px">هدية إلى أخي</div><div class="tap">اضغط لفتح الهدية ✦</div></div></div>
+
+<main>
+  <section class="card">
+    <h1 class="gold" id="title">لأخي الغالي</h1>
+    <p id="msg">يا خالي أحمد، كل ثانية وأنت طيب. مهما قلنا من كلمات شكر فلن نوفّيك حقك. أنت السند والضحكة والأمان في كل وقت، بارك الله لك في عمرك وحفظك لنا.</p>
+    <p>أعددتُ لك هذه الصفحة لتبقى ذكرى جميلة من قلبي إلى قلبك.</p>
+    <p style="font-weight:700;font-size:19px">كل العمر وأنت بخير حال وراحة بال يا أحلى خال ♥️</p>
+    <div class="sign gold" id="from">ممّن يحبك ويقدّرك ويحترمك دائمًا: يوسف المنسي</div>
+  </section>
+
+  <section class="card">
+    <div class="cal"><b id="calMonth"></b><i id="calDay"></i><small id="calSub"></small></div>
+    <h2 class="gold" style="margin-top:16px">العدّ التنازلي</h2>
+    <div class="cd">
+      <div><strong id="d">0</strong><span>يوم</span></div>
+      <div><strong id="h">0</strong><span>ساعة</span></div>
+      <div><strong id="m">0</strong><span>دقيقة</span></div>
+      <div><strong id="s">0</strong><span>ثانية</span></div>
+    </div>
+    <p id="cdNote" style="font-size:14px;color:var(--soft)"></p>
+  </section>
+
+  <section class="card">
+    <h2 class="gold">تهنئة بقرب الزفاف</h2>
+    <p>يسعدنا أن نبارك لك اقتراب حفل زفافك يوم ٦ يناير. نسأل الله أن يبارك لك ويبارك عليك ويجمع بينكما في خير، وأن يرزقكما السكينة والمودة والرحمة، وأن تكون أيامكما كلها سعادة وهناءً.</p>
+    <p id="wdNote" style="font-size:14px;color:var(--soft)"></p>
+  </section>
+
+  <section class="card">
+    <h2 class="gold">رحلة المحبة</h2>
+    <div class="tl">
+      <div><b>أفضل ذكرى</b><span>ملازمتك لي سنة ٢٠٢١.</span></div>
+      <div><b>وقفتك بجانبنا</b><span>كنت دائمًا أول من يسأل وآخر من يغادر.</span></div>
+      <div><b>ضحكتك</b><span>التي تنير كل تجمع.</span></div>
+      <div><b>اليوم</b><span>ولا يزال الحب كبيرًا والامتنان أكبر.</span></div>
+    </div>
+  </section>
+
+  <!-- 1. خانة إرسال الرسائل -> 2. خانة إرسال الصور -> 3. الرسائل المرسلة -> 4. الصور المرسلة -->
+  <section class="card">
+    <h2 class="gold">رسائل وصور المحبين</h2>
+
+    <!-- 1. خانة إرسال الرسائل -->
+    <div id="msgForm" hidden>
+      <h3 class="gold">إرسال رسالة</h3>
+      <input id="mName" placeholder="اسمك" maxlength="30">
+      <textarea id="mText" rows="3" maxlength="300" placeholder="اكتب رسالتك هنا"></textarea>
+      <select id="mVis" class="vis-sel" aria-label="لمن تظهر الرسالة">
+        <option value="public">تظهر للجميع (عامة)</option>
+        <option value="private">لأحمد المنسي فقط (خاصة)</option>
+      </select>
+      <button class="btn" id="send">إرسال الرسالة</button>
+      <p id="msgNote" style="font-size:14px;color:var(--soft)"></p>
+    </div>
+
+    <!-- 2. خانة إرسال الصور -->
+    <div id="photoForm" class="sub-block">
+      <h3 class="gold">إرسال صورة</h3>
+      <div class="photo-box">
+        <label class="photo-pick" id="phDrop">
+          <span id="phLabel">📷 اضغط لاختيار صورة</span>
+          <input type="file" accept="image/*" hidden id="pFile">
+        </label>
+        <input id="pName" placeholder="اسمك (اختياري)" maxlength="30">
+        <select id="pVis" class="vis-sel" aria-label="لمن تظهر الصورة">
+          <option value="public">تظهر للجميع (عامة)</option>
+          <option value="private">لأحمد المنسي فقط (خاصة)</option>
+        </select>
+        <button class="btn" id="sendPhoto">إرسال الصورة</button>
+        <p id="photoNote" style="font-size:13.5px;color:var(--soft);margin-top:8px"></p>
+      </div>
+    </div>
+
+    <!-- 3. الرسائل المرسلة -->
+    <div id="sentMsgsBlock" class="sub-block">
+      <h3 class="gold">الرسائل المرسلة</h3>
+      <div class="count-pill" id="msgCount">عدد الرسائل: ٠</div>
+      <div id="msgs"></div>
+    </div>
+
+    <!-- 4. الصور المرسلة -->
+    <div id="sentPhotosBlock" class="sub-block">
+      <h3 class="gold">الصور المرسلة</h3>
+      <div class="count-pill" id="photoCount">عدد الصور: ٠</div>
+      <div id="photosList"></div>
+    </div>
+
+    <div id="pw" hidden><input id="pwd" type="password" placeholder="كلمة سر الخال"><button class="btn" id="login">دخول</button></div>
+    <button id="adm" style="border:0;background:none;color:var(--soft);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;margin-top:8px">دخول الخال</button>
+  </section>
+
+  <section class="card">
+    <h2 class="gold">دعوات من القلب</h2>
+    <div id="wishes"></div>
+    <button class="btn" id="more">دعوة جديدة ✦</button>
+    <div class="sign gold" style="margin-top:20px;font-size:26px">كل عام وأنت بخير</div>
+  </section>
+</main>
+
+<nav><div>
+  <button id="top" aria-label="للأعلى">⌂</button>
+  <button class="mid" id="heart" aria-label="محبة">♥</button>
+  <button id="next" aria-label="دعوة">✉</button>
+</div></nav>
+
+<script>
+var C={date:"2026-12-02T21:00:00",wedding:"2027-01-06T00:00:00",note:"حتى عيد ميلاد أحمد المنسي",
+wishes:["وفّقك الله إلى ما يحبه ويرضاه.","أسأل الله أن يطيل في عمرك ويلبسك ثوب الصحة والعافية.","اللهم بارك له في رزقه ووقته وأهله.","أسأل الله أن يرزقك الراحة والفرحة التي تستحقها وأكثر.","اللهم اجعل أيامه كلها خيرًا وسعادة وبركة.","شكرًا لأنك خالي، وأسأل الله أن يجمعنا دائمًا على خير."]};
+var $=function(i){return document.getElementById(i)},i;
+$("intro").onclick=function(){this.classList.add("off");reveal()};
+function reveal(){var els=document.querySelectorAll(".card");
+try{var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.12});els.forEach(function(e){o.observe(e)})}catch(e){els.forEach(function(e){e.classList.add("in")})}}
+var T=new Date(C.date),W=new Date(C.wedding),mon=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],day=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+window.ar=function(n){return Number(n).toLocaleString("ar-EG",{useGrouping:false})};
+$("calMonth").textContent=mon[T.getMonth()];$("calDay").textContent=ar(T.getDate());$("calSub").textContent=day[T.getDay()]+" · الساعة "+ar(T.getHours()%12||12)+(T.getHours()>=12?" مساءً":" صباحًا");$("cdNote").textContent=C.note;
+function tick(){var now=new Date(),l=Math.max(0,T-now);
+$("d").textContent=ar(Math.floor(l/864e5));$("h").textContent=ar(Math.floor(l/36e5)%24);$("m").textContent=ar(Math.floor(l/6e4)%60);$("s").textContent=ar(Math.floor(l/1e3)%60);
+var wd=Math.ceil((W-now)/864e5);
+$("wdNote").textContent=wd>1?"بعد "+ar(wd)+" يومًا من الآن":(wd===1?"غدًا إن شاء الله":(wd===0?"اليوم هو يوم الزفاف المبارك":"ألف مبارك الزفاف"));}
+tick();setInterval(tick,1000);
+var wi=0;function showWishes(){var w=$("wishes");w.innerHTML="";for(var k=0;k<3;k++){var d=document.createElement("div");d.className="wish";d.textContent="“"+C.wishes[(wi+k)%C.wishes.length]+"”";w.appendChild(d)}wi=(wi+1)%C.wishes.length}
+showWishes();$("more").onclick=showWishes;$("next").onclick=function(){showWishes();$("more").scrollIntoView({behavior:"smooth",block:"center"})};
+$("top").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+for(i=0;i<14;i++){var p=document.createElement("span");p.className="petal";p.style.cssText="right:"+Math.random()*100+"%;--dx:"+(Math.random()*120-60)+"px;animation-duration:"+(9+Math.random()*9)+"s;animation-delay:-"+Math.random()*14+"s";document.body.appendChild(p)}
+$("heart").onclick=function(){for(var k=0;k<7;k++){var h=document.createElement("span");h.className="heart";h.textContent=["🥳🎁","🎂🎉","♥️"][k%3];h.style.cssText="left:"+(40+Math.random()*20)+"%;--dx:"+(Math.random()*140-70)+"px;animation-delay:"+k*.3+"s";document.body.appendChild(h);(function(x){setTimeout(function(){x.remove()},2200)})(h)}};
+</script>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getFirestore,collection,addDoc,deleteDoc,doc,onSnapshot,query,orderBy} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+var cfg={apiKey:"AIzaSyAieEPt9mf_G4GxIkTkYPA6-0S3T5PQHEc",authDomain:"birthday-gift-2cae7.firebaseapp.com",projectId:"birthday-gift-2cae7",appId:"1:461962979689:web:db3f92b3da80d712a5b5f8"};
+var UNCLE="elmansyy25@gmail.com",g=function(i){return document.getElementById(i)};
+var app=initializeApp(cfg),db=getFirestore(app),au=getAuth(app);
+
+var isU=false,msgsOk=false,photosOk=false;
+var allMsgs=[],allPhotos=[];
+var readyPhotoData="";
+
+var note=g("msgNote"),box=g("msgs"),pNote=g("photoNote"),pBox=g("photosList");
+g("msgForm").hidden=false;
+
+function canSee(item){
+  return (item.visibility||"public")==="public" || isU;
+}
+
+function makeVisBadge(vis){
+  var b=document.createElement("span");
+  b.className="badge"+(vis==="private"?" priv":"");
+  b.textContent=vis==="private"?"لأحمد المنسي فقط":"عامة";
+  return b;
+}
+
+function renderMsgs(){
+  var visible=allMsgs.filter(function(d){return canSee(d.data())});
+  g("msgCount").textContent="عدد الرسائل: "+ar(visible.length);
+  box.innerHTML="";
+  visible.forEach(function(d){
+    var m=d.data(),w=document.createElement("div");
+    w.className="wish msg";
+    if(isU){
+      var x=document.createElement("button");
+      x.className="del-btn";
+      x.textContent="✕";
+      x.setAttribute("aria-label","حذف");
+      x.onclick=function(){deleteDoc(doc(db,"messages",d.id)).catch(function(){note.textContent="تعذّر الحذف."})};
+      w.appendChild(x);
+    }
+    var b=document.createElement("b");
+    b.textContent=m.name||"محب";
+    var badge=makeVisBadge(m.visibility||"public");
+    var t=document.createElement("span");
+    t.className="body-txt";
+    t.textContent=m.text;
+    w.appendChild(b);
+    w.appendChild(badge);
+    w.appendChild(t);
+    box.appendChild(w);
+  });
+  note.textContent=visible.length?"":"كن أول من يكتب رسالة.";
+}
+
+function renderPhotos(){
+  var visible=allPhotos.filter(function(d){return canSee(d.data())});
+  g("photoCount").textContent="عدد الصور: "+ar(visible.length);
+  pBox.innerHTML="";
+  visible.forEach(function(d){
+    var p=d.data(),card=document.createElement("div");
+    card.className="gallery-item";
+    var img=document.createElement("img");
+    img.src=p.img;
+    img.alt="صورة من " + (p.name||"محب");
+    var row=document.createElement("div");
+    row.className="meta-row";
+    var left=document.createElement("span");
+    left.textContent="من: "+(p.name||"محب");
+    var right=document.createElement("span");
+    right.appendChild(makeVisBadge(p.visibility||"public"));
+    if(isU){
+      var x=document.createElement("button");
+      x.className="del-btn";
+      x.textContent="✕";
+      x.setAttribute("aria-label","حذف الصورة");
+      x.onclick=function(){deleteDoc(doc(db,"photos",d.id)).catch(function(){pNote.textContent="تعذّر حذف الصورة."})};
+      right.appendChild(x);
+    }
+    row.appendChild(left);
+    row.appendChild(right);
+    card.appendChild(img);
+    card.appendChild(row);
+    pBox.appendChild(card);
+  });
+  if(!visible.length){
+    var empty=document.createElement("p");
+    empty.style.cssText="font-size:14px;color:var(--soft)";
+    empty.textContent="لا توجد صور معروضة بعد.";
+    pBox.appendChild(empty);
+  }
+}
+
+function compressImage(file){
+  return new Promise(function(resolve,reject){
+    var r=new FileReader();
+    r.onerror=reject;
+    r.onload=function(){
+      var img=new Image();
+      img.onerror=reject;
+      img.onload=function(){
+        var maxSide=900,w=img.width,h=img.height;
+        if(w>maxSide||h>maxSide){
+          if(w>h){h=Math.round(h*maxSide/w);w=maxSide}
+          else{w=Math.round(w*maxSide/h);h=maxSide}
+        }
+        var c=document.createElement("canvas");
+        c.width=w;c.height=h;
+        c.getContext("2d").drawImage(img,0,0,w,h);
+        var q=0.78,out=c.toDataURL("image/jpeg",q);
+        while(out.length>650000 && q>0.35){q-=0.1;out=c.toDataURL("image/jpeg",q)}
+        resolve(out);
+      };
+      img.src=r.result;
+    };
+    r.readAsDataURL(file);
+  });
+}
+
+g("pFile").onchange=async function(e){
+  var f=e.target.files[0];
+  if(!f)return;
+  pNote.textContent="جاري تجهيز الصورة...";
+  try{
+    readyPhotoData=await compressImage(f);
+    var prev=g("phDrop").querySelector("img");
+    if(!prev){prev=document.createElement("img");prev.alt="معاينة الصورة";g("phDrop").appendChild(prev)}
+    g("phLabel").style.display="none";
+    prev.src=readyPhotoData;
+    pNote.textContent="الصورة جاهزة للإرسال.";
+  }catch(err){
+    readyPhotoData="";
+    pNote.textContent="تعذّر قراءة الصورة.";
+  }
+};
+
+g("sendPhoto").onclick=async function(){
+  if(!readyPhotoData){pNote.textContent="اختر صورة أولًا.";return}
+  var btn=g("sendPhoto");
+  btn.disabled=true;
+  pNote.textContent="جاري إرسال الصورة...";
+  try{
+    await addDoc(collection(db,"photos"),{
+      name:g("pName").value.trim().slice(0,30)||"محب",
+      visibility:g("pVis").value==="private"?"private":"public",
+      img:readyPhotoData,
+      ts:Date.now()
+    });
+    readyPhotoData="";
+    g("pFile").value="";
+    g("pName").value="";
+    var prev=g("phDrop").querySelector("img");
+    if(prev)prev.remove();
+    g("phLabel").style.display="";
+    pNote.textContent="تم إرسال الصورة بنجاح.";
+  }catch(err){
+    pNote.textContent="تعذّر إرسال الصورة (تحقق من حجم الصورة أو صلاحيات Firestore).";
+  }finally{
+    btn.disabled=false;
+  }
+};
+
+onSnapshot(query(collection(db,"messages"),orderBy("ts","desc")),function(s){
+  allMsgs=s.docs;msgsOk=true;renderMsgs();
+},function(){
+  note.textContent="تعذّر تحميل الرسائل.";
+});
+
+onSnapshot(query(collection(db,"photos"),orderBy("ts","desc")),function(s){
+  allPhotos=s.docs;photosOk=true;renderPhotos();
+},function(){
+  pNote.textContent="تعذّر تحميل الصور.";
+});
+
+onAuthStateChanged(au,function(u){
+  isU=!!u&&u.email===UNCLE;
+  g("adm").textContent=isU?"خروج":"دخول";
+  if(msgsOk)renderMsgs();
+  if(photosOk)renderPhotos();
+});
+
+g("send").onclick=async function(){
+  var t=g("mText").value.trim();
+  if(!t)return;
+  try{
+    await addDoc(collection(db,"messages"),{
+      name:g("mName").value.trim().slice(0,30)||"محب",
+      text:t.slice(0,300),
+      visibility:g("mVis").value==="private"?"private":"public",
+      ts:Date.now()
+    });
+    g("mText").value="";
+    note.textContent="تم إرسال الرسالة بنجاح.";
+  }catch(e){
+    note.textContent="تعذّر الإرسال.";
+  }
+};
+
+g("adm").onclick=function(){if(isU){signOut(au);return}g("pw").hidden=!g("pw").hidden};
+g("login").onclick=function(){
+  signInWithEmailAndPassword(au,UNCLE,g("pwd").value)
+    .then(function(){g("pw").hidden=true;g("pwd").value=""})
+    .catch(function(){note.textContent="كلمة السر غير صحيحة."});
+};
+</script>
+</body>
+</html>
